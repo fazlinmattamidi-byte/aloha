@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07121b" />
+    <meta
+      name="description"
+      content="Alora Private Bungalows, an interactive scroll driven property experience."
+    />
+    <title>Alora Private Bungalows</title>
+    <link rel="preload" as="image" href="assets/exterior.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=9" />
+  </head>
+  <body>
+    <!-- Splash Screen -->
+    <div id="splashScreen" class="splash-screen">
+      <h1 class="splash-logo">ALORA</h1>
+    </div>
+
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#tour" aria-label="Alora home">
+        <span class="brand-name">ALORA</span>
+        <span class="brand-subtitle">PRIVATE BUNGALOWS</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#residences">Residences</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#masterplan">Masterplan</a>
+        <a href="#location">Location</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="outline-button header-cta" type="button" data-open-enquiry>
+          Enquire privately
+        </button>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#residences">Residences</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#masterplan">Masterplan</a>
+      <a href="#location">Location</a>
+      <button class="gold-button" type="button" data-open-enquiry>Book a private viewing</button>
+    </aside>
+
+    <main>
+      <section class="tour" id="tour" aria-label="Interactive bungalow tour">
+        <div class="tour-stage" id="tourStage">
+          <div class="scene-stack" aria-hidden="true">
+            <div class="scene scene-exterior is-active" data-scene="0"></div>
+            <div class="scene scene-entrance" data-scene="1"></div>
+            <div class="scene scene-lifestyle" data-scene="2"></div>
+            <div class="scene scene-overview" data-scene="3"></div>
+            <div class="scene scene-plan" data-scene="4"></div>
+          </div>
+
+          <div class="cinematic-shade" aria-hidden="true"></div>
+          <div class="light-bloom" aria-hidden="true"></div>
+          <div class="transition-iris" id="transitionIris" aria-hidden="true"></div>
+
+          <div class="tour-copy tour-copy-hero is-visible" data-copy="0">
+            <p class="eyebrow">A limited collection in tropical seclusion</p>
+            <h1>Tropical luxury, <em>reimagined.</em></h1>
+            <p class="lead">
+              Scroll forward and the camera will guide you from the arrival court into the heart of the residence.
+            </p>
+            <div class="hero-actions">
+              <button class="gold-button" id="startTour" type="button">Begin the tour</button>
+              <a class="text-link" href="#residences">Skip to details <span>↘</span></a>
+            </div>
+          </div>
+
+          <div class="tour-copy tour-copy-entry" data-copy="1">
+            <p class="eyebrow">01 · The arrival</p>
+            <h2>A quiet entrance framed by light and landscape.</h2>
+            <p>
+              The central pavilion opens through full height glass, creating a direct visual line from the arrival court to the private garden.
+            </p>
+          </div>
+
+          <div class="tour-copy tour-copy-living" data-copy="2">
+            <p class="eyebrow">02 · Indoor and outdoor living</p>
+            <h2>Every room flows toward water, greenery and open sky.</h2>
+            <p>
+              The living pavilion, pool terrace and garden are planned as one continuous social space.
+            </p>
+          </div>
+
+          <div class="feature-hotspots" id="featureHotspots" aria-hidden="true">
+            <button class="hotspot hotspot-living" type="button" tabindex="-1">
+              <span class="hotspot-dot"></span>
+              <span class="hotspot-card"><small>Living pavilion</small><strong>Open plan social space</strong></span>
+            </button>
+            <button class="hotspot hotspot-pool" type="button" tabindex="-1">
+              <span class="hotspot-dot"></span>
+              <span class="hotspot-card"><small>Infinity edge</small><strong>Private reflecting pool</strong></span>
+            </button>
+            <button class="hotspot hotspot-garden" type="button" tabindex="-1">
+              <span class="hotspot-dot"></span>
+              <span class="hotspot-card"><small>Garden court</small><strong>Layered tropical planting</strong></span>
+            </button>
+          </div>
+
+          <div class="tour-copy tour-copy-overview" data-copy="3">
+            <p class="eyebrow">03 · The residence</p>
+            <h2>Designed around the rhythm of everyday life.</h2>
+            <div class="stat-grid">
+              <div><strong>4</strong><span>bedroom suites</span></div>
+              <div><strong>615 m²</strong><span>built up area</span></div>
+              <div><strong>1,180 m²</strong><span>private land</span></div>
+              <div><strong>3</strong><span>garden courtyards</span></div>
+            </div>
+          </div>
+
+          <div class="tour-copy tour-copy-plan" data-copy="4">
+            <p class="eyebrow">04 · The masterplan</p>
+            <h2>A home shaped around privacy, connection and calm.</h2>
+            <p>
+              Bedrooms occupy quiet wings while the shared pavilion opens to the central pool and garden.
+            </p>
+            <button class="gold-button" type="button" data-open-enquiry>Arrange a private viewing</button>
+          </div>
+
+          <div class="plan-card" id="planCard" aria-hidden="true">
+            <img src="assets/masterplan.webp" alt="Conceptual bungalow masterplan" />
+            <div class="plan-caption">
+              <span>Concept masterplan</span>
+              <strong>Four suite residence</strong>
+            </div>
+          </div>
+
+          <div class="tour-index" aria-label="Tour progress">
+            <span class="tour-index-current" id="tourIndexCurrent">01</span>
+            <div class="tour-index-track"><i id="tourIndexFill"></i></div>
+            <span>05</span>
+          </div>
+
+          <div class="scroll-prompt" id="scrollPrompt">
+            <span>Scroll to enter</span>
+            <span class="mouse"><i></i></span>
+          </div>
+
+          <div class="tour-chapters" id="tourChapters" aria-label="Tour chapters">
+            <button type="button" class="is-active" data-chapter="0"><span>01</span>Arrival</button>
+            <button type="button" data-chapter="1"><span>02</span>Entrance</button>
+            <button type="button" data-chapter="2"><span>03</span>Living</button>
+            <button type="button" data-chapter="3"><span>04</span>Residence</button>
+            <button type="button" data-chapter="4"><span>05</span>Plan</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-section content-section" id="residences">
+        <div class="section-label">The residences</div>
+        <div class="intro-grid">
+          <div data-reveal>
+            <p class="eyebrow dark">Private tropical architecture</p>
+            <h2>Built for long mornings, open evenings and a slower sense of time.</h2>
+          </div>
+          <div class="intro-copy" data-reveal>
+            <p>
+              Alora is a concept for twelve private bungalows arranged around mature planting, reflective water and quiet internal courtyards.
+              Every residence balances generous shared spaces with carefully separated private suites.
+            </p>
+            <a class="dark-link" href="#masterplan">View the masterplan <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="residence-cards">
+          <article class="residence-card residence-card-large" data-reveal>
+            <div class="card-image image-arrival" data-parallax="0.1"></div>
+            <div class="card-content">
+              <span>Arrival pavilion</span>
+              <strong>A framed approach through water and landscape.</strong>
+            </div>
+          </article>
+          <article class="residence-card" data-reveal>
+            <div class="card-image image-living" data-parallax="0.05"></div>
+            <div class="card-content">
+              <span>Living pavilion</span>
+              <strong>Glass walls connect the home to its garden.</strong>
+            </div>
+          </article>
+          <article class="residence-card" data-reveal>
+            <div class="card-image image-pool" data-parallax="0.08"></div>
+            <div class="card-content">
+              <span>Pool court</span>
+              <strong>A private centre for daily life and entertaining.</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="amenities-section" id="amenities">
+        <div class="amenities-background" aria-hidden="true" data-parallax="0.15"></div>
+        <div class="amenities-overlay" aria-hidden="true"></div>
+        <div class="amenities-content">
+          <p class="eyebrow">Lifestyle, elevated</p>
+          <h2>Details that disappear into the way you live.</h2>
+          <div class="amenity-list">
+            <article data-reveal>
+              <span>01</span>
+              <div><h3>Private wellness suite</h3><p>Flexible spa, gym and meditation space.</p></div>
+            </article>
+            <article data-reveal>
+              <span>02</span>
+              <div><h3>Climate responsive design</h3><p>Deep rooflines, cross ventilation and shaded courtyards.</p></div>
+            </article>
+            <article data-reveal>
+              <span>03</span>
+              <div><h3>Integrated smart home</h3><p>Lighting, security and climate control in one system.</p></div>
+            </article>
+            <article data-reveal>
+              <span>04</span>
+              <div><h3>Private tropical garden</h3><p>Layered planting planned for privacy throughout the year.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="masterplan-section content-section" id="masterplan">
+        <div class="section-label">Masterplan</div>
+        <div class="masterplan-grid">
+          <div class="masterplan-text" data-reveal>
+            <p class="eyebrow dark">Designed around you</p>
+            <h2>A clear separation between shared life and private retreat.</h2>
+            <p>
+              The main pavilion holds the living, dining and kitchen spaces. Four suites are positioned around garden courts, giving every room a sense of privacy and a direct connection to nature.
+            </p>
+            <div class="plan-legend">
+              <span><i></i> Shared pavilion</span>
+              <span><i></i> Private suites</span>
+              <span><i></i> Water and landscape</span>
+            </div>
+            <button class="dark-button" type="button" data-open-enquiry>Request full property details</button>
+          </div>
+          <figure class="masterplan-figure" data-reveal>
+            <img src="assets/masterplan.webp" alt="Alora conceptual bungalow masterplan" loading="lazy" data-parallax="0.05" />
+            <figcaption>Concept plan shown for design demonstration.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="location-section" id="location">
+        <div class="location-background"></div>
+        <div class="location-overlay-content" data-reveal>
+          <div class="location-header">
+            <h2>ALORA LOCATION</h2>
+            <p class="eyebrow">PRIVATE BUNGALOWS</p>
+          </div>
+          
+          <div class="location-desc">
+            <h3 class="gold-subtitle">CONNECTED TO<br>THE BEST OF BALI</h3>
+            <p>
+              Perfectly positioned in Tumbak Bayuh, Canggu. Alora offers seamless access to iconic beaches, vibrant lifestyle hubs, and Bali's cultural experiences.
+              Your private escape, connected to everything that matters.
+            </p>
+          </div>
+
+          <div class="location-address">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+            <div class="address-text">
+              <strong>TUMBAK BAYUH, CANGGU</strong>
+              <span>BADUNG, BALI, INDONESIA</span>
+            </div>
+          </div>
+
+          <a href="https://www.google.com/maps/place/Tumbak+Bayuh,+Mengwi,+Badung+Regency,+Bali/" target="_blank" rel="noopener noreferrer" class="outline-button location-btn">
+            VIEW GOOGLE MAPS <span>→</span>
+          </a>
+
+          <div class="location-legend">
+            <div class="legend-item">
+              <div class="legend-icon icon-dest"></div>
+              <span>DESTINATION</span>
+            </div>
+            <div class="legend-item">
+              <div class="legend-icon icon-route"></div>
+              <span>MAIN ROUTE</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="enquiry-section">
+        <div class="enquiry-image" data-parallax="0.1"></div>
+        <div class="enquiry-panel" data-reveal>
+          <p class="eyebrow">Private appointments</p>
+          <h2>Experience the residence in person.</h2>
+          <p>
+            Request the full brochure, floor plans and an appointment with the property team.
+          </p>
+          <button class="gold-button" type="button" data-open-enquiry>Book a private viewing</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#tour">
+        <span class="brand-name">ALORA</span>
+        <span class="brand-subtitle">PRIVATE BUNGALOWS</span>
+      </a>
+      <p>Interactive property concept by Key Role.</p>
+      <a href="#tour">Return to top ↑</a>
+    </footer>
+
+    <dialog class="enquiry-dialog" id="enquiryDialog">
+      <button class="dialog-close" id="dialogClose" type="button" aria-label="Close enquiry form">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      
+      <div class="dialog-heading">
+        <p class="eyebrow">Private enquiry</p>
+        <h2>Arrange your Alora viewing.</h2>
+        <p class="desc">Complete the form and the property team will contact you.</p>
+      </div>
+      
+      <form id="enquiryForm" class="luxury-form">
+        <div class="input-group">
+          <input name="name" type="text" id="fname" required placeholder=" " />
+          <label for="fname">Full Name</label>
+        </div>
+        <div class="input-group">
+          <input name="email" type="email" id="femail" required placeholder=" " />
+          <label for="femail">Email Address</label>
+        </div>
+        <div class="input-group">
+          <input name="phone" type="tel" id="fphone" required placeholder=" " />
+          <label for="fphone">Phone Number</label>
+        </div>
+        <div class="input-group">
+          <select name="appointment" id="fapp" required>
+            <option value="" disabled selected hidden></option>
+            <option value="Weekday morning">Weekday morning</option>
+            <option value="Weekday afternoon">Weekday afternoon</option>
+            <option value="Weekend">Weekend</option>
+            <option value="Online presentation">Online presentation</option>
+          </select>
+          <label for="fapp">Preferred Appointment</label>
+        </div>
+        <div class="input-group full-width">
+          <textarea name="message" id="fmsg" rows="3" required placeholder=" "></textarea>
+          <label for="fmsg">Message</label>
+        </div>
+        <button class="gold-button full-width solid" type="submit">Send Enquiry</button>
+        <p class="form-status full-width" id="formStatus" role="status"></p>
+      </form>
+    </dialog>
+
+    <script src="https://unpkg.com/lenis@1.1.5/dist/lenis.min.js"></script>
+    <script src="script.js?v=2"></script>
+  </body>
+</html>
